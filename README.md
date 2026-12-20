@@ -1,12 +1,12 @@
 # O-QT MCP Server [![CI](https://github.com/ToxMCP/oqt-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ToxMCP/oqt-mcp/actions/workflows/ci.yml) [![DOI](https://img.shields.io/badge/DOI-10.64898%2F2026.02.06.703989-blue)](https://doi.org/10.64898/2026.02.06.703989) [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE) [![Release](https://img.shields.io/github/v/release/ToxMCP/oqt-mcp?sort=semver)](https://github.com/ToxMCP/oqt-mcp/releases) [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
-> Part of **ToxMCP** Suite -> https://github.com/ToxMCP/toxmcp
->
-> O-QT MCP is the ToxMCP suite's specialized OECD QSAR Toolbox workflow engine.
-> It is designed to be consumed by downstream orchestrators or any other MCP-compatible client.
+**O-QT MCP connects AI assistants to the OECD QSAR Toolbox.** Run profilers, compare analogues and prepare read-across dossiers for expert review.
 
-**Public MCP endpoint for the OECD QSAR Toolbox.**  
-Run QSAR workflows, grouping/read-across dossiers, and audit-ready PDF reports through any MCP-aware agent (Claude Code, Codex CLI, Gemini CLI, etc.).
+[Quick start](#quick-start) · [Research and citations](#related-resources) · [Report an issue](https://github.com/ToxMCP/oqt-mcp/issues)
+
+**Which analogues would you keep?** Compare your shortlist with AI suggestions in an [in4R read-across pilot](https://www.in4r.ai/services/oecd-qsar-toolbox-read-across). Document which analogues you’d use for your endpoint and why.
+
+in4R founder [Ivo Djidrovski, PhD](https://www.in4r.ai/founder) maintains this [ToxMCP](https://github.com/ToxMCP/toxmcp) connector. The [original O-QT Assistant](https://github.com/VHP4Safety/O-QT-OECD-QSAR-Toolbox-AI-assistant) is a separate research project.
 
 ## Architecture
 
