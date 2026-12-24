@@ -1,6 +1,6 @@
 # Stable SDK2 migration and hosting
 
-The unreleased v0.4.0 candidate uses `mcp==2.2.0`. Modern clients use protocol `2026-07-28` at the existing `/mcp` URL. Handshake-era clients retain protocol `2025-03-26`, initialization/notification behavior and `mcp/tool/list` / `mcp/tool/call` aliases. No deployment, package publication or live Toolbox qualification is implied by this candidate.
+Version 0.4.0 introduced `mcp==2.2.0`. Modern clients use protocol `2026-07-28` at the existing `/mcp` URL. Handshake-era clients retain protocol `2025-03-26`, initialization/notification behavior and `mcp/tool/list` / `mcp/tool/call` aliases. No deployment, package publication or live Toolbox qualification is implied by this candidate.
 
 ## Authentication and roles
 

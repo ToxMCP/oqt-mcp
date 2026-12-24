@@ -7,7 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.4.0] - Unreleased SDK2 candidate
+## [0.4.1] - 2026-12-24
+
+### Security
+- Update Authlib to 1.9.11 and require 1.9.1 or newer. Update joserfc, certifi and opentelemetry-api in the lock. The earlier versions had published advisories.
+
+### Fixed
+- Advertise only enabled MCP capabilities to legacy clients.
+
+### Changed
+- Pin CI actions to verified upstream releases and require Black 26.10.1 for development.
+- Clarify the QSAR Toolbox workflows and the read-across pilot in the README.
+
+## [0.4.0] - 2026-10-02
 
 - Add stable MCP 2.2.0 modern HTTP and authenticated dual-generation stdio while retaining released HTTP handshakes and aliases.
 - Delegate to existing OIDC, role checks, privacy audit and scientific workflow handlers, including out-of-domain warnings and human review checkpoints.
